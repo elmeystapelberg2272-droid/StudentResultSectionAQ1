@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elmey\\source\\repos\\FA1\\StudentResultSectionAQ1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBC844C-B891-4FB9-A88C-0500E2648EB0}|StudentResults\\StudentResults.csproj|c:\\users\\elmey\\source\\repos\\fa1\\studentresultsectionaq1\\studentresults\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BBC844C-B891-4FB9-A88C-0500E2648EB0}|StudentResults\\StudentResults.csproj|solutionrelative:studentresults\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\elmey\\source\\repos\\FA1\\StudentResultSectionAQ1\\StudentResults\\Program.cs",
+              "RelativeDocumentMoniker": "StudentResults\\Program.cs",
+              "ToolTip": "C:\\Users\\elmey\\source\\repos\\FA1\\StudentResultSectionAQ1\\StudentResults\\Program.cs",
+              "RelativeToolTip": "StudentResults\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:16:43.778Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

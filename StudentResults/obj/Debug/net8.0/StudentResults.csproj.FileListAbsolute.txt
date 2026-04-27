@@ -1,0 +1,14 @@
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\bin\Debug\net8.0\StudentResults.exe
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\bin\Debug\net8.0\StudentResults.deps.json
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\bin\Debug\net8.0\StudentResults.runtimeconfig.json
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\bin\Debug\net8.0\StudentResults.dll
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\bin\Debug\net8.0\StudentResults.pdb
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\obj\Debug\net8.0\StudentResults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\obj\Debug\net8.0\StudentResults.AssemblyInfoInputs.cache
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\obj\Debug\net8.0\StudentResults.AssemblyInfo.cs
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\obj\Debug\net8.0\StudentResults.csproj.CoreCompileInputs.cache
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\obj\Debug\net8.0\StudentResults.dll
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\obj\Debug\net8.0\refint\StudentResults.dll
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\obj\Debug\net8.0\StudentResults.pdb
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\obj\Debug\net8.0\StudentResults.genruntimeconfig.cache
+C:\Users\elmey\source\repos\FA1\StudentResultSectionAQ1\StudentResults\obj\Debug\net8.0\ref\StudentResults.dll
